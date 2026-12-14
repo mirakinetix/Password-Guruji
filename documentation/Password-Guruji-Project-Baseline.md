@@ -324,6 +324,6 @@ The user approved moving from baseline review into the initial offline desktop i
 - A bundled EFF long word list is used for passphrase generation and is attributed in documentation/THIRD-PARTY-NOTICES.md.
 - Implementation completion and compilation do not establish security certification. App workflows still require user-led local testing, and release readiness still requires the reviews described in this baseline.
 
-## Cross-platform candidate update — 21 November 2026
+## Cross-platform beta update — 21 November 2026
 
-The cross-platform working branch now targets Java 25 and preserves the implemented Swing UI (the application is not JavaFX). GitHub-hosted testing and native packaging cover Windows x64, Ubuntu x64, macOS Intel and macOS ARM64. See [Release readiness](RELEASE-READINESS.md) for verified results and exclusions, and [Cross-platform beta](CROSS-PLATFORM-BETA.md) for installation/test instructions. These updates supersede the earlier Java 17/distribution decision above. Public release and tester invitations remain subject to explicit owner approval.
+PR #2 moved the build to Java 25 and retained the Swing implementation. GitHub-hosted testing and native packaging cover Windows x64, Ubuntu x64, macOS Intel and macOS ARM64. See [Release readiness](RELEASE-READINESS.md) for verified results and exclusions, and [Cross-platform beta](CROSS-PLATFORM-BETA.md) for installation/test instructions. These updates supersede the earlier Java 17/distribution decision above. The [0.1.0 fictional-data beta](https://github.com/mirakinetix/Password-Guruji/releases/tag/v0.1.0-beta.1) was published on 21 November 2026. Production use and any future release require a separate readiness decision and explicit owner approval.

@@ -1,12 +1,12 @@
 # Password Guruji — Installation Guide
 
-**Brand:** Mirakinetix. **Application:** 0.1.0 beta candidate. **Native package build:** 1.0.1.
+**Brand:** Mirakinetix. **Application:** 0.1.0 beta. **Native package build:** 1.0.1.
 
 Use synthetic test data only. These unsigned packages are not production-approved and have not received an independent security audit. The numeric native version is an installer build number, not a stable 1.0 application release. Check the recorded revision and matching installer results in [Release readiness](RELEASE-READINESS.md).
 
 ## Download and verify
 
-Download the artifact for your operating system and processor from the reviewed **Cross-platform beta candidate** workflow run. Extract the Actions ZIP. Keep the installer, its adjacent `.sha256` file, and `build-metadata.json` together. The metadata identifies the exact source commit, application version, native version, and application JAR hash. CI artifacts expire after seven days; retain a reviewed copy when needed. They are not a published release.
+Open the [published beta release](https://github.com/mirakinetix/Password-Guruji/releases/tag/v0.1.0-beta.1) and download the installer for your operating system and processor. Keep the installer and its matching `.sha256` file in the same folder. `SHA256SUMS.txt` lists the hashes for all eight packages. The [beta release report](https://github.com/mirakinetix/Password-Guruji/releases/download/v0.1.0-beta.1/BETA-RELEASE-STATUS.md) identifies the source commit and links the workflow evidence.
 
 Compare the installer checksum with its matching file before opening it:
 
@@ -64,12 +64,12 @@ Use a private local folder on a filesystem supporting private file permissions a
 
 A persistent sibling such as `vault.pgv.lock` coordinates access. Its presence is normal even after the app exits. Do not delete or edit it to bypass a conflict, and never select it as a vault or backup destination.
 
-Backup creation requires a new filename and a filesystem that supports publishing through a hard link. Recovery can read an authenticated backup from read-only storage without a writable lock file. Before an upgrade, create an encrypted backup, record its location and the password that protects it, then close every app window. Keep a copy of the prior installer. Install the reviewed candidate and verify a disposable vault before proceeding with testing. Do not assume an older application can read a vault rewritten by a newer build.
+Backup creation requires a new filename and a filesystem that supports publishing through a hard link. Recovery can read an authenticated backup from read-only storage without a writable lock file. Before an upgrade, create an encrypted backup, record its location and the password that protects it, then close every app window. Keep a copy of the prior installer. Install the verified beta package and check a disposable vault before proceeding with testing. Do not assume an older application can read a vault rewritten by a newer build.
 
 If an update or save fails, preserve the existing vault and backup. Do not overwrite the only copy or repeatedly force a save. Close other instances and reopen the latest vault; for an unsupported filesystem, copy the closed vault to a private supported local folder and open that copy. A corrupt or wrong-password vault cannot be repaired by renaming its lock file. Restore a known-good encrypted backup to a separate test location first.
 
 ## Older portable Windows ZIP packages
 
-Older manual-test ZIPs contain an app folder and runtime rather than a setup wizard. Extract the entire archive, preserve its folder layout, and run `Password Guruji\Password Guruji.exe`. They do not create Start menu entries. To remove one, close the app and remove its extracted application folder, retaining test vaults and backups separately. Their old behavior and password rules do not describe this candidate.
+Older manual-test ZIPs contain an app folder and runtime rather than a setup wizard. Extract the entire archive, preserve its folder layout, and run `Password Guruji\Password Guruji.exe`. They do not create Start menu entries. To remove one, close the app and remove its extracted application folder, retaining test vaults and backups separately. Refer to the matching guide for the older package’s behavior and password policy.
 
 See the [User Manual](USER-MANUAL.md) for day-to-day use and [Manual Test Guide](MANUAL-TEST-GUIDE.md) for test scope. Never attach vaults, plaintext CSV exports, passwords, or process dumps to a bug report.

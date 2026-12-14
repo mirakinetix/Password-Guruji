@@ -1,6 +1,6 @@
-# Password Guruji — Cross-platform beta candidate
+# Password Guruji — Cross-platform beta
 
-**Fictional credentials only. Verify the exact candidate revision and obtain owner approval before distribution. Production and real-secret use remain blocked.**
+**Fictional credentials only. The published beta is for controlled testing. Production and real-secret use remain blocked.**
 
 ## Scope and architecture
 
@@ -8,9 +8,9 @@ The inspected application is Java Swing, not JavaFX. This work preserves Swing a
 
 Native packages include a Java runtime. Maven builds require JDK 25, Maven 3.9+, and network access to resolve build dependencies. Runtime vault operations remain offline. The dependency scan contacts OSV with public package names/versions only.
 
-## Candidate artifacts
+## Published beta installers
 
-After the current candidate passes all required checks, open its matching successful **Cross-platform beta candidate** run linked from the draft PR. Earlier successful runs validate older source only. Download the installer artifact for your OS and architecture, extract the Actions ZIP, and compare the native installer against its adjacent SHA-256 file. Artifacts expire after seven days; retain a reviewed copy if needed. They are CI artifacts, not a published GitHub release.
+Download the installer and matching SHA-256 file for your operating system and architecture from [`v0.1.0-beta.1`](https://github.com/mirakinetix/Password-Guruji/releases/tag/v0.1.0-beta.1). The [beta release report](https://github.com/mirakinetix/Password-Guruji/releases/download/v0.1.0-beta.1/BETA-RELEASE-STATUS.md) links exact-commit checks for all four hosted platforms. For a future build, use evidence tied to the candidate revision. GitHub Actions archives have a seven-day retention period.
 
 | System | Runner | Files | Installation verification intended |
 | --- | --- | --- | --- |
@@ -19,11 +19,11 @@ After the current candidate passes all required checks, open its matching succes
 | macOS Intel | macos-15-intel | PKG and DMG | PKG install/runtime/startup; uninstall/reinstall; DMG integrity |
 | macOS Apple Silicon | macos-15 | ARM64 PKG and DMG | PKG install/runtime/startup; uninstall/reinstall; DMG integrity |
 
-Consult RELEASE-READINESS.md for actual results rather than treating this table as a success claim. Windows runners use Windows Server, not Windows 11. The local Windows 11 desktop test supplies separate evidence. Fedora/Debian container checks are separate from physical desktops; no RHEL, Wayland desktop, physical Mac, or consumer Gatekeeper test is implied.
+The [release readiness report](RELEASE-READINESS.md) records the verified results. The Windows runner uses Windows Server. Local Windows 11 desktop testing supplies separate evidence. Fedora/Debian container checks are separate from physical desktops; no RHEL, Wayland desktop, physical Mac, or consumer Gatekeeper test is implied.
 
 Installation verification also runs seven functional checks against the installed JAR and its bundled runtime: vault creation, encrypted record round trip, wrong-password rejection, password generation, bundled passphrase word list, TOTP vector, and tamper rejection. The native GUI launcher is checked for early process exit; visual rendering and installer wizard interaction remain manual tests.
 
-Native package version **1.0.1** is a packaging build number required by Apple's positive-major-version rule. The application remains **0.1.0, beta candidate**, not a stable 1.0 release. The artifact metadata records both versions.
+Native package version **1.0.1** is a packaging build number required by Apple's positive-major-version rule. The published application version is **0.1.0 beta**. The artifact metadata records both versions.
 
 ## Install on Windows
 
@@ -96,4 +96,4 @@ The application has no dedicated diagnostic logging system. Capture terminal err
 - `python tools/package-native.py`: build native installers on the current supported OS after verify. Requires JDK 25/JAVA_HOME; WiX on Windows, rpm/fakeroot on Linux, Apple command-line tools on macOS.
 - `tools/verify-installation.py` refuses to run outside disposable GitHub Actions environments.
 
-See RELEASE-READINESS.md and draft PR #2 for the results linked to the candidate revision. Functional tests do not certify cryptography, measure all entropy properties, or prove absence of memory copies. See SECURITY-REVIEW.md and SIGNING-REQUIREMENTS.md.
+See [release readiness](RELEASE-READINESS.md) and the [published beta report](https://github.com/mirakinetix/Password-Guruji/releases/download/v0.1.0-beta.1/BETA-RELEASE-STATUS.md) for results tied to the tested source. Functional tests do not certify cryptography, measure all entropy properties, or prove absence of memory copies. See SECURITY-REVIEW.md and SIGNING-REQUIREMENTS.md.

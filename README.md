@@ -4,7 +4,7 @@
 
 Password Guruji is an offline-first Java desktop password manager and encrypted personal vault from Mirakinetix.
 
-> **Current status: manual-testing build.** Use synthetic data only. This project has not received an independent security audit and is not a production-certified password manager.
+> **Published beta for fictional data only.** Download [Password Guruji 0.1.0 beta](https://github.com/mirakinetix/Password-Guruji/releases/tag/v0.1.0-beta.1) and follow the [installation guide](documentation/INSTALLATION-GUIDE.md). Independent security review and production approval remain outstanding.
 
 ## Try the included sample
 
@@ -40,7 +40,8 @@ This build does not provide cloud sync, live breach monitoring, account recovery
 
 ## Documentation
 
-- [Cross-platform candidate installation and testing](documentation/CROSS-PLATFORM-BETA.md)
+- [Cross-platform beta installation and testing](documentation/CROSS-PLATFORM-BETA.md)
+- [Project context and maintenance plan](documentation/PROJECT-CONTEXT.md)
 - [Release readiness and verified evidence](documentation/RELEASE-READINESS.md)
 - [Release notes](documentation/RELEASE-NOTES.md)
 - [Contributing](CONTRIBUTING.md)
