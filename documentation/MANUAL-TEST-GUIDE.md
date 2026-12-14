@@ -2,7 +2,7 @@
 
 **Product:** Password Guruji
 **Brand:** Mirakinetix
-**Build:** Unsigned 0.1.0 beta candidate; native installer build 1.0.1 on Windows, Linux and macOS. Record the source commit from BETA-CANDIDATE.txt.
+**Build:** Published [0.1.0 beta](https://github.com/mirakinetix/Password-Guruji/releases/tag/v0.1.0-beta.1) with unsigned native installers, build 1.0.1. The tagged source commit is `94f21902e3c005ccf6c174257991f97b166e8f95`.
 **Test scope:** Local desktop testing with a disposable vault and synthetic data
 
 ## Before testing
@@ -10,14 +10,14 @@
 - Use a throwaway test vault and synthetic entries only. Do not enter real passwords, account recovery codes, payment details, identity data, or live TOTP secrets.
 - The minimum for a new normal vault is **15 Unicode characters**. Only explicit sample mode permits six. Never reuse a real password. Existing short-password vaults must still unlock.
 - Keep the test vault and test backups in a dedicated temporary folder.
-- Record the build ID from START-HERE.txt, Windows version, and test-vault path. Never put a master password or secret in a screenshot or report.
+- Record the release tag, installer filename, OS version, CPU architecture and a redacted test-vault path. For an older portable ZIP, record its build ID from `START-HERE.txt`.
 - The app is designed to work offline. Footer links open a browser only when clicked.
 
 ## Test in scope
 
 ### 1. Launch and create a disposable vault
 
-- Launch **Password Guruji\Password Guruji.exe** from the extracted ZIP.
+- For the published beta, install and start Password Guruji using the [installation guide](INSTALLATION-GUIDE.md). For an older portable Windows ZIP, launch **Password Guruji\Password Guruji.exe** from the extracted folder.
 - Confirm the create-vault screen, icon, dark theme, footer, and displayed vault path.
 - Confirm passwords shorter than 15 characters and mismatched confirmation are rejected.
 - Create a vault with a unique, disposable password of at least 15 characters.
@@ -94,7 +94,7 @@ Vault-unlock Google Authenticator/MFA is **not part of this build**. Per-record 
 
 ## Report a result
 
-For each issue, include the test section, result (Pass/Fail/Blocked/Not tested), expected and actual behavior, build ID, Windows version, reproduction steps using synthetic data, and a screenshot with secrets removed.
+For each issue, include the test section, result (Pass/Fail/Blocked/Not tested), expected and actual behavior, build ID or release tag, OS version, CPU architecture, reproduction steps using synthetic data, and a screenshot with secrets removed.
 
 Never include the master password, generated passwords, TOTP secret/code, vault contents, or plaintext CSV in a report.
 ## Hardening regression checklist

@@ -1,7 +1,7 @@
 # Password Guruji — User Manual
 
 **Brand:** Mirakinetix
-**Application:** 0.1.0 beta candidate. **Native package build:** 1.0.1 (not a stable 1.0 release).
+**Application:** 0.1.0 beta. **Native package build:** 1.0.1.
 
 Password Guruji is an offline Java desktop password vault. The vault is stored on your device; the app has no account or cloud sync in this build.
 
@@ -32,7 +32,7 @@ Only explicit demonstration mode, launched with `--sample-vault` and a disposabl
 
 The master password cannot be reset or recovered. If it is lost, the vault and its backups may become unusable. Keep encrypted backups and store the master password safely outside the vault.
 
-For native installation on Windows, macOS, or Linux and security prompts, follow the [Installation Guide](INSTALLATION-GUIDE.md). Hosted installer evidence is pending; the [Release readiness](RELEASE-READINESS.md) report records actual results. The Manual Test Guide describes test scope.
+For native installation on Windows, macOS, or Linux and security prompts, follow the [Installation Guide](INSTALLATION-GUIDE.md). The [published beta report](https://github.com/mirakinetix/Password-Guruji/releases/download/v0.1.0-beta.1/BETA-RELEASE-STATUS.md) records the installer results. The [manual test guide](MANUAL-TEST-GUIDE.md) describes test scope.
 
 ## 2. Create or open a vault
 
@@ -203,6 +203,6 @@ This build does not provide cloud sync, browser autofill, live breach monitoring
 - **An interrupted save leaves a `.pending` file:** preserve the original vault and existing backups. Do not rename temporary files over the vault; they may be incomplete. Check a copy of the original or restore a known-good encrypted backup to a separate location first.
 - **The updated app cannot open a vault:** verify the selected path and build identifier, preserve the original, and test a known-good backup copy. Do not assume an older application can read the newest vault format.
 
-For reports, include the operating system, architecture, source commit from `build-metadata.json`, installer format, exact error, and steps using fictional data. Redact usernames and home-folder paths. Never upload a vault, backup, CSV export, master password, authenticator secret, heap dump, or full process dump.
+For reports, include the operating system, architecture, source commit from the published beta report or matching CI build metadata, installer format, exact error, and steps using fictional data. Redact usernames and home-folder paths. Never upload a vault, backup, CSV export, master password, authenticator secret, heap dump, or full process dump.
 
 For installation help, see the Installation Guide. For the tester's scope, see the Manual Test Guide. For vault-file details, see the Vault Format document.
